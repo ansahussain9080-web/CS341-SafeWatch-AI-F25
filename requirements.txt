@@ -1,0 +1,5 @@
+langgraph
+opencv-python
+ultralytics
+streamlit
+pandas
